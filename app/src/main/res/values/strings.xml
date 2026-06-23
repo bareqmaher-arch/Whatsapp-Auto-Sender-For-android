@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WhatsApp Auto Sender</string>
+    <string name="app_tagline">Schedule it. Attach it. Sent automatically.</string>
+
+    <string name="accessibility_service_label">WhatsApp Auto Sender</string>
+    <string name="accessibility_service_description">Allows the app to automatically tap the Send button in WhatsApp at the time you scheduled. No data is collected or shared.</string>
+
+    <!-- Home -->
+    <string name="home_title">Scheduled Messages</string>
+    <string name="empty_title">No scheduled messages yet</string>
+    <string name="empty_subtitle">Tap + to schedule your first WhatsApp message</string>
+    <string name="add_message">New message</string>
+    <string name="edit_message">Edit message</string>
+    <string name="menu_settings">Settings</string>
+
+    <!-- Form -->
+    <string name="field_target_type">Send to</string>
+    <string name="type_contact">Contact</string>
+    <string name="type_group">Group</string>
+    <string name="field_target_name">Contact / group name</string>
+    <string name="field_target_name_hint">Exactly as it appears in WhatsApp</string>
+    <string name="pick_contact">Pick from contacts</string>
+    <string name="field_phone">Phone number (optional)</string>
+    <string name="field_phone_hint">With country code, e.g. 9647xxxxxxxxx</string>
+    <string name="field_message">Message</string>
+    <string name="field_message_hint">Type your message…</string>
+
+    <string name="attach_media">Attachment</string>
+    <string name="attach_image">Image</string>
+    <string name="attach_video">Video</string>
+    <string name="attach_none">None</string>
+    <string name="attach_pick">Choose file</string>
+    <string name="attach_remove">Remove</string>
+
+    <string name="field_date">Date</string>
+    <string name="field_time">Time</string>
+    <string name="field_repeat">Repeat</string>
+    <string name="repeat_none">Once</string>
+    <string name="repeat_daily">Daily</string>
+    <string name="repeat_weekly">Weekly</string>
+
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_ok">OK</string>
+    <string name="send_now">Send now</string>
+
+    <!-- Status -->
+    <string name="status_pending">Scheduled</string>
+    <string name="status_sent">Sent</string>
+    <string name="status_failed">Failed</string>
+    <string name="status_cancelled">Cancelled</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="lang_english">English</string>
+    <string name="settings_theme">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+
+    <string name="settings_permissions">Permissions</string>
+    <string name="perm_accessibility">Accessibility service</string>
+    <string name="perm_accessibility_desc">Lets the app tap “Send” for you automatically</string>
+    <string name="perm_overlay">Display over other apps</string>
+    <string name="perm_overlay_desc">Allows opening WhatsApp at the scheduled time</string>
+    <string name="perm_alarm">Exact alarms</string>
+    <string name="perm_alarm_desc">Required to fire exactly on time</string>
+    <string name="perm_notifications">Notifications</string>
+    <string name="perm_notifications_desc">Shows sending progress</string>
+    <string name="perm_granted">Granted</string>
+    <string name="perm_enable">Enable</string>
+
+    <string name="settings_about">About</string>
+    <string name="credit">Developed by Bareq Maher</string>
+    <string name="credit_github">View on GitHub</string>
+    <string name="github_url" translatable="false">https://github.com/bareqmaher-arch</string>
+    <string name="version_label">Version %1$s</string>
+
+    <!-- Validation / toasts -->
+    <string name="validation_target">Please enter the contact or group name</string>
+    <string name="validation_content">Add a message or an attachment</string>
+    <string name="validation_time">Choose a date and time in the future</string>
+    <string name="saved_toast">Message scheduled</string>
+    <string name="deleted_toast">Message deleted</string>
+    <string name="whatsapp_not_installed">WhatsApp is not installed on this device</string>
+
+    <!-- Permissions banner -->
+    <string name="permissions_banner">Enable permissions so messages can be sent automatically</string>
+    <string name="permissions_setup">Set up</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Scheduled sending</string>
+    <string name="notif_channel_desc">Notifications shown while a scheduled message is being sent</string>
+    <string name="notif_sending_title">Sending WhatsApp message…</string>
+    <string name="notif_sending_text">Opening WhatsApp for %1$s</string>
+
+    <!-- Confirm dialogs -->
+    <string name="confirm_delete_title">Delete message?</string>
+    <string name="confirm_delete_text">This scheduled message will be removed.</string>
+
+    <string name="cd_back">Back</string>
+    <string name="cd_add">Add</string>
+    <string name="cd_settings">Settings</string>
+
+    <!-- Multiple / cloned WhatsApp apps -->
+    <string name="send_via">Send via</string>
+    <string name="app_auto">Automatic</string>
+    <string name="default_whatsapp">Default WhatsApp app</string>
+    <string name="multi_app_note">More than one WhatsApp was detected — choose which one sends this message.</string>
+    <string name="clone_badge">Dual</string>
+</resources>

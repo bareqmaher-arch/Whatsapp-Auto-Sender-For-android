@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مُرسل واتساب التلقائي</string>
+    <string name="app_tagline">جدوِل. أرفِق. يُرسَل تلقائيًا.</string>
+
+    <string name="accessibility_service_label">مُرسل واتساب التلقائي</string>
+    <string name="accessibility_service_description">تتيح هذه الخدمة للتطبيق الضغط تلقائيًا على زر الإرسال في واتساب في الوقت الذي حددته. لا يتم جمع أو مشاركة أي بيانات.</string>
+
+    <!-- الرئيسية -->
+    <string name="home_title">الرسائل المجدولة</string>
+    <string name="empty_title">لا توجد رسائل مجدولة بعد</string>
+    <string name="empty_subtitle">اضغط على + لجدولة أول رسالة واتساب</string>
+    <string name="add_message">رسالة جديدة</string>
+    <string name="edit_message">تعديل الرسالة</string>
+    <string name="menu_settings">الإعدادات</string>
+
+    <!-- النموذج -->
+    <string name="field_target_type">الإرسال إلى</string>
+    <string name="type_contact">جهة اتصال</string>
+    <string name="type_group">مجموعة</string>
+    <string name="field_target_name">اسم جهة الاتصال / المجموعة</string>
+    <string name="field_target_name_hint">كما يظهر تمامًا داخل واتساب</string>
+    <string name="pick_contact">اختر من جهات الاتصال</string>
+    <string name="field_phone">رقم الهاتف (اختياري)</string>
+    <string name="field_phone_hint">مع رمز الدولة، مثال: 9647xxxxxxxxx</string>
+    <string name="field_message">نص الرسالة</string>
+    <string name="field_message_hint">اكتب رسالتك…</string>
+
+    <string name="attach_media">المرفق</string>
+    <string name="attach_image">صورة</string>
+    <string name="attach_video">فيديو</string>
+    <string name="attach_none">بدون</string>
+    <string name="attach_pick">اختر ملفًا</string>
+    <string name="attach_remove">إزالة</string>
+
+    <string name="field_date">التاريخ</string>
+    <string name="field_time">الوقت</string>
+    <string name="field_repeat">التكرار</string>
+    <string name="repeat_none">مرة واحدة</string>
+    <string name="repeat_daily">يوميًا</string>
+    <string name="repeat_weekly">أسبوعيًا</string>
+
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_ok">حسنًا</string>
+    <string name="send_now">إرسال الآن</string>
+
+    <!-- الحالة -->
+    <string name="status_pending">مجدولة</string>
+    <string name="status_sent">تم الإرسال</string>
+    <string name="status_failed">فشل الإرسال</string>
+    <string name="status_cancelled">أُلغيت</string>
+
+    <!-- الإعدادات -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_language">اللغة</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="lang_english">English</string>
+    <string name="settings_theme">المظهر</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+
+    <string name="settings_permissions">الأذونات</string>
+    <string name="perm_accessibility">خدمة إمكانية الوصول</string>
+    <string name="perm_accessibility_desc">تتيح للتطبيق الضغط على «إرسال» نيابةً عنك تلقائيًا</string>
+    <string name="perm_overlay">العرض فوق التطبيقات الأخرى</string>
+    <string name="perm_overlay_desc">يسمح بفتح واتساب في الوقت المجدول</string>
+    <string name="perm_alarm">المنبهات الدقيقة</string>
+    <string name="perm_alarm_desc">مطلوبة للإرسال في الوقت المحدد بدقة</string>
+    <string name="perm_notifications">الإشعارات</string>
+    <string name="perm_notifications_desc">لعرض تقدّم عملية الإرسال</string>
+    <string name="perm_granted">مُفعّلة</string>
+    <string name="perm_enable">تفعيل</string>
+
+    <string name="settings_about">حول التطبيق</string>
+    <string name="credit">برمجة وتطوير بارق ماهر</string>
+    <string name="credit_github">عرض على GitHub</string>
+    <string name="version_label">الإصدار %1$s</string>
+
+    <!-- التحقق / الرسائل -->
+    <string name="validation_target">الرجاء إدخال اسم جهة الاتصال أو المجموعة</string>
+    <string name="validation_content">أضف نصًا أو مرفقًا</string>
+    <string name="validation_time">اختر تاريخًا ووقتًا في المستقبل</string>
+    <string name="saved_toast">تمت جدولة الرسالة</string>
+    <string name="deleted_toast">تم حذف الرسالة</string>
+    <string name="whatsapp_not_installed">تطبيق واتساب غير مُثبّت على الجهاز</string>
+
+    <!-- شريط الأذونات -->
+    <string name="permissions_banner">فعّل الأذونات حتى تُرسَل الرسائل تلقائيًا</string>
+    <string name="permissions_setup">إعداد</string>
+
+    <!-- الإشعارات -->
+    <string name="notif_channel_name">الإرسال المجدول</string>
+    <string name="notif_channel_desc">إشعارات تظهر أثناء إرسال رسالة مجدولة</string>
+    <string name="notif_sending_title">جارٍ إرسال رسالة واتساب…</string>
+    <string name="notif_sending_text">يتم فتح واتساب لـ %1$s</string>
+
+    <!-- مربعات التأكيد -->
+    <string name="confirm_delete_title">حذف الرسالة؟</string>
+    <string name="confirm_delete_text">سيتم حذف هذه الرسالة المجدولة.</string>
+
+    <string name="cd_back">رجوع</string>
+    <string name="cd_add">إضافة</string>
+    <string name="cd_settings">الإعدادات</string>
+
+    <!-- تعدد تطبيقات واتساب / النسخ المزدوجة -->
+    <string name="send_via">الإرسال عبر</string>
+    <string name="app_auto">تلقائي</string>
+    <string name="default_whatsapp">تطبيق واتساب الافتراضي</string>
+    <string name="multi_app_note">تم اكتشاف أكثر من تطبيق واتساب — اختر أيّها يُرسل هذه الرسالة.</string>
+    <string name="clone_badge">مزدوج</string>
+</resources>

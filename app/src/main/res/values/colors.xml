@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light / default window chrome -->
+    <color name="window_bg">#FFF4F6F8</color>
+    <color name="status_bar">#FFF4F6F8</color>
+
+    <!-- Splash is always the dark branded background -->
+    <color name="splash_bg">#FF0F141A</color>
+
+    <!-- Brand -->
+    <color name="brand_yellow">#FFF7C948</color>
+    <color name="ic_launcher_background">#FF0F141A</color>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Rounded badge -->
+    <path
+        android:pathData="M28,16 h64 a12,12 0 0 1 12,12 v64 a12,12 0 0 1 -12,12 h-64 a12,12 0 0 1 -12,-12 v-64 a12,12 0 0 1 12,-12 z"
+        android:fillColor="#F7C948" />
+
+    <!-- Paper plane -->
+    <group
+        android:scaleX="2.7"
+        android:scaleY="2.7"
+        android:translateX="27"
+        android:translateY="27">
+        <path
+            android:pathData="M2.01,21L23,12 2.01,3 2,10l15,2 -15,2z"
+            android:fillColor="#0F141A" />
+    </group>
+</vector>
